@@ -1,0 +1,28 @@
+body{
+    margin: 50px;
+    padding:20px;
+    box-sizing: border-box;
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+}
+.one{
+    border-radius: 50%;
+}
+.one{
+    border: 3px solid black;
+}
+.two{
+    text-align: left;
+}
+#one{
+    text-align: center;
+}
+#two{
+    text-align: left;
+}
+div{
+    background-color: rgb(147, 133, 114);
+    height: 50px;
+    width: 400px;
+}
